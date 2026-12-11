@@ -1,0 +1,150 @@
+
+.contact-section {
+  background-color: #f1f0e9;
+  padding: 100px 30px;
+}
+
+/* Heading */
+
+.contact-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.contact-heading span {
+  color: #87966a;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.contact-heading h2 {
+  color: #263b2d;
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 500;
+  margin: 18px 0;
+}
+
+.contact-heading h2 em {
+  color: #87966a;
+}
+
+.contact-heading p {
+  color: #77766f;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Main Container */
+
+.contact-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 60px;
+}
+
+/* Contact Information */
+
+.contact-info h3,
+.contact-form h3 {
+  color: #263b2d;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.contact-item {
+  margin-bottom: 25px;
+}
+
+.contact-item h4 {
+  color: #263b2d;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.contact-item p {
+  color: #77766f;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Form */
+
+.contact-form {
+  background-color: #faf9f6;
+  padding: 35px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e4e2d9;
+  outline: none;
+  background: transparent;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #263b2d;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #87966a;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  background-color: #263b2d;
+  color: white;
+  border: none;
+  padding: 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #87966a;
+}
+
+.success-message {
+  color: #39754b;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .contact-section {
+    padding: 65px 20px;
+  }
+
+  .contact-heading h2 {
+    font-size: 32px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .contact-form {
+    padding: 25px 18px;
+  }
+}

@@ -1,0 +1,115 @@
+
+/* Main Navbar */
+.navbar {
+  width: 100%;
+  background-color: #faf9f6;
+  padding: 22px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #e9e7df;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  color: #263b2d;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #87966a;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #44443f;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #87966a;
+}
+
+/* Book Button */
+.book-btn {
+  text-decoration: none;
+  color: white;
+  background-color: #263b2d;
+  padding: 13px 22px;
+  font-size: 13px;
+  transition: background 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #87966a;
+}
+
+/* Mobile Toggle */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 25px;
+  color: #263b2d;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+  .nav-container {
+    padding: 0 20px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: #faf9f6;
+    flex-direction: column;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid #e9e7df;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .book-btn {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
